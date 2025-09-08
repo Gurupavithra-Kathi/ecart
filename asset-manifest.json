@@ -1,0 +1,23 @@
+{
+  "files": {
+    "main.css": "/ecart/static/css/main.505d4699.css",
+    "main.js": "/ecart/static/js/main.cc4086a1.js",
+    "static/js/453.34c0ca24.chunk.js": "/ecart/static/js/453.34c0ca24.chunk.js",
+    "static/media/background-pattern-banner.jpg": "/ecart/static/media/background-pattern-banner.600bff517d0d4b8f6e40.jpg",
+    "static/media/juice.png": "/ecart/static/media/juice.651c65e329354ef6e737.png",
+    "static/media/bread.png": "/ecart/static/media/bread.921772543a6d05125996.png",
+    "static/media/download.png": "/ecart/static/media/download.6ea3ee66a73fe3d511b7.png",
+    "static/media/fruits.png": "/ecart/static/media/fruits.39d4fd38db5b1783752c.png",
+    "static/media/product1.png": "/ecart/static/media/product1.144d0e47503685072a93.png",
+    "static/media/flat-hill.png": "/ecart/static/media/flat-hill.fc3eeaa944f843ebb1f1.png",
+    "static/media/wallet.png": "/ecart/static/media/wallet.32399fcfdb0a37107c18.png",
+    "index.html": "/ecart/index.html",
+    "main.505d4699.css.map": "/ecart/static/css/main.505d4699.css.map",
+    "main.cc4086a1.js.map": "/ecart/static/js/main.cc4086a1.js.map",
+    "453.34c0ca24.chunk.js.map": "/ecart/static/js/453.34c0ca24.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.505d4699.css",
+    "static/js/main.cc4086a1.js"
+  ]
+}
